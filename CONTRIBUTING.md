@@ -8,7 +8,7 @@ Before you write, read:
 
 - `spec/topic-types.md`: topic types, front matter, the blocks you can
   use, and the rules `tools/validate-topic-files` checks.
-- `STYLE.md`: voice, images, and how interface text appears.
+- `CONTENT-DEVELOPMENT-GUIDE.md`: voice, images, and how interface text appears.
 - `wordlist.md`: the project's terms.
 
 Start each new topic by copying a template from `templates/`, and run

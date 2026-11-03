@@ -61,3 +61,11 @@ chosen. Desktop only; there are no phone breakpoints.
 .note    { border-left-color: var(--bs-info); }
 .tip     { border-left-color: var(--bs-success); }
 .warning { border-left-color: var(--bs-warning); }
+
+/* Right sidebar: start the "On this page" list level with the page's
+   first heading instead of the page title. The offset is the height of the
+   title and a typical description. Once you scroll, the list sticks to the
+   top of the window as usual. */
+#quarto-margin-sidebar {
+  margin-top: 178px;
+}

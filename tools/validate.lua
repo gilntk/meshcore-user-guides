@@ -249,10 +249,11 @@ function Pandoc(doc)
   if is_task then
     for _, cls in ipairs { "prereq", "steps", "result" } do
       local n = counts[cls] or 0
-      if n == 0 then
-        report("S1", string.format('This task has no "%s" block. A task needs one prereq, one steps, and one result.', cls))
+      if n == 0 and cls ~= "prereq" then
+        report("S1", string.format('This task has no "%s" block. A task needs one steps and one result, and can have one prereq.', cls))
       elseif n > 1 then
-        report("S1", string.format('This task has %d "%s" blocks. A task has exactly one.', n, cls))
+        report("S1", string.format('This task has %d "%s" blocks. A task has %s.', n, cls,
+          cls == "prereq" and "at most one" or "exactly one"))
       end
     end
     local p, s, r = positions.prereq, positions.steps, positions.result

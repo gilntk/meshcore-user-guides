@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 947 380" width="947" height="380">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#E76F51"/></marker></defs>
+<rect width="947" height="380" fill="#FFFFFF"/>
+<rect x="20" y="12" width="150" height="326" rx="20" fill="#4A5568"/>
+<rect x="29" y="25" width="132" height="300" rx="9" fill="#FFFFFF"/>
+<rect x="29" y="25" width="132" height="36" rx="9" fill="#EDF2F7"/>
+<rect x="29" y="45" width="132" height="16" fill="#EDF2F7"/>
+<text x="95.0" y="49" text-anchor="middle" font-size="12" font-weight="bold" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Chat with Bob</text>
+<rect x="63.400000000000006" y="80" width="90.6" height="26" rx="11" fill="#E76F51"/>
+<text x="72.4" y="97" font-size="11.5" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif">Hello world</text>
+<rect x="36" y="118" width="103.8" height="26" rx="11" fill="#EDF2F7"/>
+<text x="45" y="135" font-size="11.5" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Hi! Heard you</text>
+<rect x="36" y="156" width="110.39999999999999" height="26" rx="11" fill="#EDF2F7"/>
+<text x="45" y="173" font-size="11.5" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Where are you?</text>
+<rect x="50.2" y="194" width="103.8" height="26" rx="11" fill="#E76F51"/>
+<text x="59.2" y="211" font-size="11.5" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif">North of town</text>
+<rect x="38" y="286" width="92" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1.5"/>
+<circle cx="142" cy="299" r="13" fill="#E76F51"/>
+<path d="M 136 293 L 149 299 L 136 305 Z" fill="#FFFFFF"/>
+<text x="95.0" y="360" text-anchor="middle" font-size="14" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Alice's app</text>
+<rect x="777" y="12" width="150" height="326" rx="20" fill="#4A5568"/>
+<rect x="786" y="25" width="132" height="300" rx="9" fill="#FFFFFF"/>
+<rect x="786" y="25" width="132" height="36" rx="9" fill="#EDF2F7"/>
+<rect x="786" y="45" width="132" height="16" fill="#EDF2F7"/>
+<text x="852.0" y="49" text-anchor="middle" font-size="12" font-weight="bold" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Chat with Alice</text>
+<rect x="793" y="80" width="90.6" height="26" rx="11" fill="#EDF2F7"/>
+<text x="802" y="97" font-size="11.5" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Hello world</text>
+<rect x="807.2" y="118" width="103.8" height="26" rx="11" fill="#E76F51"/>
+<text x="816.2" y="135" font-size="11.5" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif">Hi! Heard you</text>
+<rect x="800.6" y="156" width="110.39999999999999" height="26" rx="11" fill="#E76F51"/>
+<text x="809.6" y="173" font-size="11.5" fill="#FFFFFF" font-family="Helvetica, Arial, sans-serif">Where are you?</text>
+<rect x="793" y="194" width="103.8" height="26" rx="11" fill="#EDF2F7"/>
+<text x="802" y="211" font-size="11.5" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">North of town</text>
+<rect x="795" y="286" width="92" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E0" stroke-width="1.5"/>
+<circle cx="899" cy="299" r="13" fill="#E76F51"/>
+<path d="M 893 293 L 906 299 L 893 305 Z" fill="#FFFFFF"/>
+<text x="852.0" y="360" text-anchor="middle" font-size="14" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Bob's app</text>
+<line x1="170" y1="200" x2="236" y2="200" stroke="#4A5568" stroke-width="3"/>
+<line x1="711" y1="200" x2="777" y2="200" stroke="#4A5568" stroke-width="3"/>
+<g transform="translate(258,200) scale(1.6)">
+<line x1="7" y1="-18" x2="7" y2="-34" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round"/>
+<rect x="-13" y="-18" width="26" height="36" rx="5" fill="#2A9D8F"/>
+<rect x="-8" y="-12" width="16" height="10" rx="2" fill="#FFFFFF" opacity="0.7"/>
+</g>
+<text x="258" y="252" text-anchor="middle" font-size="14" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Alice's companion</text>
+<g transform="translate(689,200) scale(1.6)">
+<line x1="7" y1="-18" x2="7" y2="-34" stroke="#2A9D8F" stroke-width="3" stroke-linecap="round"/>
+<rect x="-13" y="-18" width="26" height="36" rx="5" fill="#2A9D8F"/>
+<rect x="-8" y="-12" width="16" height="10" rx="2" fill="#FFFFFF" opacity="0.7"/>
+</g>
+<text x="689" y="252" text-anchor="middle" font-size="14" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Bob's companion</text>
+<rect x="348" y="95" width="251" height="205" rx="40" fill="#F7FAFC" stroke="#A0AEC0" stroke-width="2" stroke-dasharray="7 6"/>
+<line x1="400" y1="230" x2="473" y2="150" stroke="#A0AEC0" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="400" y1="230" x2="546" y2="230" stroke="#A0AEC0" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="473" y1="150" x2="546" y2="230" stroke="#A0AEC0" stroke-width="2" stroke-dasharray="6 5"/>
+<g transform="translate(400,230) scale(0.7)">
+<line x1="0" y1="20" x2="0" y2="58" stroke="#2F4B7C" stroke-width="4"/>
+<line x1="-16" y1="60" x2="16" y2="60" stroke="#2F4B7C" stroke-width="4" stroke-linecap="round"/>
+<line x1="0" y1="-20" x2="0" y2="-46" stroke="#2F4B7C" stroke-width="3"/>
+<circle cx="0" cy="-48" r="3.5" fill="#2F4B7C"/>
+<rect x="-16" y="-20" width="32" height="40" rx="5" fill="#2F4B7C"/>
+<rect x="-10" y="-13" width="20" height="5" rx="2" fill="#FFFFFF" opacity="0.6"/>
+</g>
+<g transform="translate(473,150) scale(0.7)">
+<line x1="0" y1="20" x2="0" y2="58" stroke="#2F4B7C" stroke-width="4"/>
+<line x1="-16" y1="60" x2="16" y2="60" stroke="#2F4B7C" stroke-width="4" stroke-linecap="round"/>
+<line x1="0" y1="-20" x2="0" y2="-46" stroke="#2F4B7C" stroke-width="3"/>
+<circle cx="0" cy="-48" r="3.5" fill="#2F4B7C"/>
+<rect x="-16" y="-20" width="32" height="40" rx="5" fill="#2F4B7C"/>
+<rect x="-10" y="-13" width="20" height="5" rx="2" fill="#FFFFFF" opacity="0.6"/>
+</g>
+<g transform="translate(546,230) scale(0.7)">
+<line x1="0" y1="20" x2="0" y2="58" stroke="#2F4B7C" stroke-width="4"/>
+<line x1="-16" y1="60" x2="16" y2="60" stroke="#2F4B7C" stroke-width="4" stroke-linecap="round"/>
+<line x1="0" y1="-20" x2="0" y2="-46" stroke="#2F4B7C" stroke-width="3"/>
+<circle cx="0" cy="-48" r="3.5" fill="#2F4B7C"/>
+<rect x="-16" y="-20" width="32" height="40" rx="5" fill="#2F4B7C"/>
+<rect x="-10" y="-13" width="20" height="5" rx="2" fill="#FFFFFF" opacity="0.6"/>
+</g>
+<text x="473.5" y="324" text-anchor="middle" font-size="14" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Local MeshCore network</text>
+<line x1="282" y1="200" x2="342" y2="200" stroke="#E76F51" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g transform="translate(312.0,178)">
+<path d="M -8 -10 L 4 -10 L 8 -6 L 8 10 L -8 10 Z" fill="#FFFFFF" stroke="#E76F51" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 4 -10 L 4 -6 L 8 -6" fill="none" stroke="#E76F51" stroke-width="1.5"/>
+<line x1="-4" y1="-2" x2="4" y2="-2" stroke="#E76F51" stroke-width="1.5"/>
+<line x1="-4" y1="2" x2="4" y2="2" stroke="#E76F51" stroke-width="1.5"/>
+<line x1="-4" y1="6" x2="2" y2="6" stroke="#E76F51" stroke-width="1.5"/>
+</g>
+<line x1="605" y1="200" x2="663" y2="200" stroke="#E76F51" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<g transform="translate(634.0,178)">
+<path d="M -8 -10 L 4 -10 L 8 -6 L 8 10 L -8 10 Z" fill="#FFFFFF" stroke="#E76F51" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 4 -10 L 4 -6 L 8 -6" fill="none" stroke="#E76F51" stroke-width="1.5"/>
+<line x1="-4" y1="-2" x2="4" y2="-2" stroke="#E76F51" stroke-width="1.5"/>
+<line x1="-4" y1="2" x2="4" y2="2" stroke="#E76F51" stroke-width="1.5"/>
+<line x1="-4" y1="6" x2="2" y2="6" stroke="#E76F51" stroke-width="1.5"/>
+</g>
+<text x="203.0" y="190" text-anchor="middle" font-size="12" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Bluetooth</text>
+<text x="744.0" y="190" text-anchor="middle" font-size="12" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">Bluetooth</text>
+<text x="312.0" y="222" text-anchor="middle" font-size="12" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">LoRa</text>
+<text x="634.0" y="222" text-anchor="middle" font-size="12" fill="#2D3748" font-family="Helvetica, Arial, sans-serif">LoRa</text>
+</svg>

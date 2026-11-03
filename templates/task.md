@@ -2,17 +2,21 @@
 id: subject-action
 type: task
 description: >-
-  Replace this with the topic's introductory paragraph. It prints as the
-  first paragraph on the page and serves as the topic's short description,
-  so say what the reader will do and why.
+  Replace this with the task's context: when or why the reader would do it.
+  It prints as the first paragraph on the page and serves as the topic's
+  short description, so don't repeat the title or the steps.
 app_version: "1.47"
 ---
 
-# Do the task
+# Verb the object
 
 <!-- Copy this file to docs/<id>.md, then replace the id, description,
-app_version, title, and body. Type 1. for every step; the build numbers
-them. Rules: spec/topic-types.md. -->
+app_version, title, and body. Write the title as a verb and its object,
+such as "Create a private channel". Type 1. for every step; the build
+numbers them. Rules: spec/topic-types.md. -->
+
+<!-- The prereq block is optional. Delete it if there's nothing to set up
+first. -->
 
 ::: prereq
 - What must be true before the reader starts, such as: Your radio is

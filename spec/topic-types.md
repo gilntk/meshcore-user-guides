@@ -5,7 +5,7 @@ which blocks you can use, and the rules the checker enforces. Every rule
 below has a code, and the checker prints that code with each problem it
 finds, so you can look the rule up here.
 
-How the guides are written (voice, images, UI text) is in `STYLE.md`.
+How the guides are written (voice, images, UI text) is in `CONTENT-DEVELOPMENT-GUIDE.md`.
 Terms are in `wordlist.md`.
 
 ## Topic files
@@ -33,7 +33,7 @@ app_version: "1.47"
 |---|---|---|
 | `id` | yes | The topic's permanent name. Lowercase letters, digits, and hyphens. Unique across all three books. Never change it once assigned. |
 | `type` | yes | `concept` or `task`. |
-| `description` | yes | The topic's introductory paragraph and short description in one. It prints as the first full paragraph on the page, so don't repeat it in the body. Length is your call. |
+| `description` | yes | The topic's introductory paragraph and short description in one. It prints as the first full paragraph on the page, so don't repeat it in the body. In a task, it gives the context: when or why the reader would do the task. Length is your call. |
 | `app_version` | no | The app version the topic describes, in quotes (`"1.47"`). |
 
 The `>-` after `description:` lets the paragraph run over several lines.
@@ -54,9 +54,11 @@ options. A concept can use any block except `prereq`, `steps`, and
 
 ### Task
 
-Walks the reader through one procedure. A task has, in this order:
+Walks the reader through one procedure. Write its title as a verb and its
+object, such as "Create a private channel". A task has, in this order:
 
-1. One `prereq` block: what must be true before starting.
+1. An optional `prereq` block: what must be true before starting. Leave it
+   out if there's nothing to set up first.
 2. One `steps` block: the procedure, one action per step.
 3. One `result` block: what the reader has when they're done.
 
@@ -118,7 +120,7 @@ the block is its caption.
 | F3 | `id` uses only lowercase letters, digits, and hyphens. |
 | U1 | No two topics share an `id`. |
 | T1 | The topic has exactly one level-1 heading, and any ID on it matches `id`. |
-| S1 | A task has exactly one `prereq`, one `steps`, and one `result` block. |
+| S1 | A task has exactly one `steps` and one `result` block, and at most one `prereq`. |
 | S2 | A `steps` block contains at least one numbered step. |
 | S3 | `prereq`, `steps`, and `result` appear only in tasks. |
 | S4 | In a task, `prereq` comes before `steps`, and `steps` before `result`. |

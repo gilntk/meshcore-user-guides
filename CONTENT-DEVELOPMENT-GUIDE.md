@@ -1,13 +1,62 @@
-# Style guide
+# Content development guide
 
-This is the style guide for the project. It covers how the guides are
-written and how their source is put together: file organization, Pandoc
-Markdown, images, and how interface text appears on the page. It applies to
-every contributor, human or AI, and to every file in `docs/`.
+This is the content development guide for the project. It covers how the
+guides are written and how their source is put together: file organization,
+Pandoc Markdown, images, and how interface text appears on the page. It
+applies to every contributor, human or AI, and to every file in `docs/`.
 
 Terminology lives in a separate file, `wordlist.md`. Topic types, front
 matter, and the blocks you can use are defined in `spec/topic-types.md`,
 and `tools/validate-topic-files` enforces them.
+
+## Topic types and structure
+
+The guides follow DITA's information architecture: every topic is one type,
+and each type has a set shape. There's no DITA tooling. You write plain
+Markdown files and follow that shape by hand.
+
+- **Concept:** explains what something is or how it works.
+- **Task:** walks through doing one thing, with numbered steps and a
+  result, and prerequisites when there are any.
+- **Reference:** added later, when the guides need it.
+
+To the reader, every topic is a title and a first paragraph, followed by
+more paragraphs, lists, and images. Write the title as the topic's level-1
+heading, in the usual Markdown way (one `#`). The first paragraph, also
+known as the short description, goes in the front matter, after
+`description:`. What you write below the title starts with the second
+paragraph and continues from there, with more headings, lists, images, and
+inline markup.
+
+This is a bit of a workaround. It's how DITA's information architecture
+fits into hand-written Markdown.
+
+The guides use Pandoc Markdown, a version of Markdown that adds a few blocks
+for things plain Markdown can't do, such as putting text beside a
+screenshot. They're described under General authoring and Images.
+
+The templates make this easier. `templates/concept.md` and
+`templates/task.md` already have the front matter fields, the title, and
+the required sections in place. Copy the matching one to start a new topic,
+and fill it in.
+
+### Writing task topics
+
+A task walks the reader through doing one thing. Start from
+`templates/task.md`.
+
+- **Title:** a verb and its object, such as "Create a private channel".
+- **Description:** the context. Say when or why the reader would do this
+  task. Don't repeat the title or the steps.
+- **Prerequisites (optional):** what must be true before the reader starts,
+  such as a paired radio. Leave the `prereq` block out if there's nothing to
+  set up first.
+- **Steps:** one action per step, as a numbered list inside the `steps`
+  block. Start every step with `1.`, and the build numbers them in order
+  (1, 2, 3). To put a screenshot beside a step, wrap the step in a `pair`.
+  See `templates/task.md` for how this looks.
+- **Result:** what the reader has when they're done, such as "The channel
+  appears in your Channels list."
 
 ## Files and structure
 
@@ -20,23 +69,41 @@ and `tools/validate-topic-files` enforces them.
 - Give every section you link to an explicit ID (`{#section-id}`) so links
   survive heading edits. Link with `[Section title](#section-id)`.
 
-## Pandoc Markdown
+## General authoring
 
-- Notes and warnings use fenced divs, so HTML and PDF can style them:
+### Notes, tips, and warnings
 
-  ```
-  ::: note
-  Text of the note.
-  :::
-  ```
+Use these to set a short piece of text apart from the flow of the topic:
 
-  Allowed classes: `note`, `tip`, `warning`.
-- Put text beside a screenshot with a `pair` block. The text goes on the
-  left and the screenshot on the right; the stylesheet sets the widths, so
-  don't add `width` to an image inside a `pair`. See `spec/topic-types.md`
-  for `pair` and the task blocks (`prereq`, `steps`, `result`).
-- Things to check against the app go in HTML comments that start with
-  `VERIFY:`. Run `grep -rn "VERIFY:" docs` before a release; none should remain.
+- **Note:** something worth knowing that isn't part of the main path.
+- **Tip:** a shortcut or an easier way to do something.
+- **Warning:** something that can lose data or cause a problem the reader
+  can't easily undo.
+
+Keep each one to a sentence or two, and use them sparingly, so they still
+stand out.
+
+Each one is a fenced div, a block that Pandoc Markdown provides. Write it
+like this, with `note`, `tip`, or `warning` after the opening colons:
+
+```
+::: note
+Text of the note.
+:::
+```
+
+### Comments
+
+We accept inline comments in the usual HTML form, which Pandoc Markdown
+allows. Comments don't appear on the website or in the PDF.
+
+```
+<!-- A comment for other writers. -->
+```
+
+When something needs checking against the app, start the comment with
+`VERIFY:`. Run `grep -rn "VERIFY:" docs` before a release; none should
+remain.
 
 ## Images
 
@@ -91,6 +158,23 @@ with numbered callouts don't get the outline.
 
 ```
 ![Caption sentence.](/media/chapter-slug/image-name.png){#fig:image-name width=40% alt="Description of the screen."}
+```
+
+### Text beside a screenshot
+
+Put text beside a screenshot with a `pair` block. The text goes on the
+left and the screenshot on the right. A `pair` holds one screenshot, and it
+works around paragraphs or inside numbered steps. Don't add `width` to an
+image inside a `pair`; the layout sets the size.
+
+Like notes and tips, a `pair` is a fenced div:
+
+```
+::: pair
+Text that goes with the screenshot.
+
+![](/media/chapter-slug/image-name.png){alt="Description of the screen."}
+:::
 ```
 
 ### Looping videos

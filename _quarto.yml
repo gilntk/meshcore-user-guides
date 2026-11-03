@@ -6,6 +6,10 @@ book:
   title: "MeshCore User Guide"
   chapters:
     - index.md
+    - part: "Get Started"
+      chapters:
+        - docs/get-started-overview.md
+        - docs/get-started-setup.md
     - docs/learn-the-ui.md
 
 # Chapter numbers are off until the chapter structure is settled.
@@ -18,3 +22,4 @@ format:
   html:
     theme: cosmo
     css: styles/style.css
+    toc-title: "On this page"
