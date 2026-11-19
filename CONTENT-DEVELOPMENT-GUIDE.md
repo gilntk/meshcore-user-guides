@@ -15,10 +15,10 @@ The guides follow DITA's information architecture: every topic is one type,
 and each type has a set shape. There's no DITA tooling. You write plain
 Markdown files and follow that shape by hand.
 
-- **Concept:** explains what something is or how it works.
-- **Task:** walks through doing one thing, with numbered steps and a
+- **Concept** — Explains what something is or how it works.
+- **Task** — Walks through doing one thing, with numbered steps and a
   result, and prerequisites when there are any.
-- **Reference:** added later, when the guides need it.
+- **Reference** — Added later, when the guides need it.
 
 To the reader, every topic is a title and a first paragraph, followed by
 more paragraphs, lists, and images. Write the title as the topic's level-1
@@ -66,6 +66,11 @@ A task walks the reader through doing one thing. Start from
   order is set in the book configuration, not by file names.
 - Give each topic one level-1 heading, its title. It doesn't need an ID;
   the topic's `id` serves as its ID.
+- Start every title and heading with a noun (for a concept or a section
+  that describes something) or a verb (for a task), such as "Message
+  flooding" or "Send a direct message". Don't start with a question word
+  such as why, how, what, where, or when. The exception is an FAQ, where
+  each heading is the reader's question.
 - Give every section you link to an explicit ID (`{#section-id}`) so links
   survive heading edits. Link with `[Section title](#section-id)`.
 
@@ -75,9 +80,9 @@ A task walks the reader through doing one thing. Start from
 
 Use these to set a short piece of text apart from the flow of the topic:
 
-- **Note:** something worth knowing that isn't part of the main path.
-- **Tip:** a shortcut or an easier way to do something.
-- **Warning:** something that can lose data or cause a problem the reader
+- **Note** — Something worth knowing that isn't part of the main path.
+- **Tip** — A shortcut or an easier way to do something.
+- **Warning** — Something that can lose data or cause a problem the reader
   can't easily undo.
 
 Keep each one to a sentence or two, and use them sparingly, so they still
@@ -90,6 +95,17 @@ like this, with `note`, `tip`, or `warning` after the opening colons:
 ::: note
 Text of the note.
 :::
+```
+
+### Term lists
+
+When a list introduces terms and describes each one, write the term in
+bold, then a spaced em dash, then a description of one or two full
+sentences. Start it with a capital letter and end it with a period. Don't
+use a colon after the term.
+
+```
+- **Channels** — Group conversations that anyone with the channel can read.
 ```
 
 ### Comments
@@ -138,6 +154,15 @@ text isn't ready to publish.
   what it is, such as "A phone screenshot of…".
 
 ### Screenshots
+
+Put new screenshots in `media/incoming/` as you take them, with their
+original date-stamped file names. Git ignores that folder. Once a batch is
+sorted, cropped, outlined, and renamed into `media/<chapter-slug>/`, the
+originals can be deleted from `media/incoming/`.
+
+Keep every working file in `media/incoming/`: originals, uncropped versions,
+recordings, and contact sheets. Only finished images that a topic uses go in
+`media/<chapter-slug>/`.
 
 Insert phone screenshots as PNG. Inside a `pair`, leave out `width`; the
 stylesheet sizes them. Outside a `pair`, use `width=40%`, which keeps them

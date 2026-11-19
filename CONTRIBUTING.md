@@ -59,6 +59,21 @@ A few things work differently from DITA:
   an invalid structure, so run `tools/validate-topic-files` as you work.
   It also runs on every pull request.
 
+## What to send, and how
+
+Contributions come in two kinds, and each has its own route.
+
+- **Content fixes.** Correcting an inaccuracy, making wording clearer,
+  improving a description, or replacing a screenshot. Open a pull request
+  directly.
+- **Structural changes.** Anything that changes how the guides are
+  organized: the books, the chapters, the order of topics, or the topic
+  rules in `spec/topic-types.md`. Open an issue first to discuss it.
+
+The maintainer decides on structural changes and may make an accepted
+change directly rather than merging a pull request for it. When that
+happens, the issue or commit credits whoever suggested it.
+
 ## Licensing your contributions
 
 The project's writing is licensed under CC BY 4.0, and its code under the

@@ -12,8 +12,9 @@ like this, one topic at a time:
     --lua-filter tools/validate.lua docs/some-topic.md
 
 It writes no document. It prints each problem to stderr and exits with
-status 1 if it found any. (U1, unique IDs across topics, is checked by
-tools/validate-topic-files, since it needs every topic at once.)
+status 1 if it found any. (U1, unique topic IDs, and U2, unique heading
+and figure IDs, are checked by tools/validate-topic-files, since they need
+every topic at once.)
 ]]
 
 if PANDOC_VERSION < { 3, 0 } then

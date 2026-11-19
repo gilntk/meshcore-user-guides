@@ -72,6 +72,23 @@ if [ -n "$dupes" ]; then
   done <<< "$dupes"
 fi
 
+# U2: no two headings or figures share an ID. Checked across all of docs/,
+# like U1.
+iddupes="$(
+  find docs -name '*.md' -type f | sort | while IFS= read -r f; do
+    grep -oE '\{#[A-Za-z0-9:_.-]+' "$f" | awk -v file="$f" '{ sub(/^\{#/, ""); print $0 "\t" file }'
+  done | sort | awk -F '\t' '
+    { n[$1]++; if (!seen[$1 SUBSEP $2]++) files[$1] = (files[$1] == "") ? $2 : files[$1] ", " $2 }
+    END { for (id in n) if (n[id] > 1) print id "\t" files[id] }'
+)"
+
+if [ -n "$iddupes" ]; then
+  failed=1
+  while IFS="$(printf '\t')" read -r id where; do
+    echo "[U2] The ID \"#$id\" is used more than once: $where. Give each heading and figure its own ID that names what it covers." >&2
+  done <<< "$iddupes"
+fi
+
 count="${#files[@]}"
 if [ "$failed" -eq 0 ]; then
   echo "Checked $count topic(s): all passed."
@@ -81,6 +98,9 @@ else
   [ "$bad_topics" -gt 0 ] && summary="problems in $bad_topics topic(s)"
   if [ -n "$dupes" ]; then
     [ -n "$summary" ] && summary="$summary, plus duplicate ids" || summary="duplicate ids"
+  fi
+  if [ -n "$iddupes" ]; then
+    [ -n "$summary" ] && summary="$summary, plus duplicate heading or figure IDs" || summary="duplicate heading or figure IDs"
   fi
   echo "Checked $count topic(s): $summary. See spec/topic-types.md for each rule." >&2
   exit 1

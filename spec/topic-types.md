@@ -44,6 +44,15 @@ Each topic has exactly one level-1 heading, its title. You don't need to
 give it an ID; the build uses the front matter `id`. If you do give it one,
 it must match `id`.
 
+## Heading IDs
+
+Give each heading below the title an ID that names what the section covers,
+in as few words as possible, such as `{#join-hashtag-channel}` or
+`{#leave-channel}`. Don't use a generic ID that other topics could reuse,
+such as `{#procedure}`. Readers don't see IDs, but they show up in link
+URLs and in the source. Figure IDs follow the same rule after the `fig:`
+prefix.
+
 ## Topic types
 
 ### Concept
@@ -119,6 +128,7 @@ the block is its caption.
 | F2 | `type` is `concept` or `task`. |
 | F3 | `id` uses only lowercase letters, digits, and hyphens. |
 | U1 | No two topics share an `id`. |
+| U2 | No two headings or figures in the guide share an ID. |
 | T1 | The topic has exactly one level-1 heading, and any ID on it matches `id`. |
 | S1 | A task has exactly one `steps` and one `result` block, and at most one `prereq`. |
 | S2 | A `steps` block contains at least one numbered step. |

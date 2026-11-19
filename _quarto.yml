@@ -6,11 +6,29 @@ book:
   title: "MeshCore User Guide"
   chapters:
     - index.md
-    - part: "Get Started"
+    - part: docs/get-started.md
       chapters:
         - docs/get-started-overview.md
-        - docs/get-started-setup.md
-    - docs/learn-the-ui.md
+        - docs/get-started-hardware.md
+        - docs/get-started-flash.md
+        - docs/get-started-install.md
+        - docs/get-started-connect.md
+        - docs/get-started-companion-setup.md
+        - docs/get-started-test-message.md
+        - docs/learn-the-ui.md
+    - part: docs/chat-with-users.md
+      chapters:
+        - docs/chat-join-channel.md
+        - docs/chat-channel-message.md
+        - docs/chat-create-private-channel.md
+        - docs/chat-direct-message.md
+        - docs/chat-room.md
+        - docs/chat-channel-message-parts.md
+    - part: docs/manage-contacts.md
+      chapters:
+        - docs/contacts-find.md
+        - docs/contacts-favorites.md
+    - docs/view-the-map.md
 
 # Chapter numbers are off until the chapter structure is settled.
 number-sections: false

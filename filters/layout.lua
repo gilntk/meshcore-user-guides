@@ -16,6 +16,9 @@ What it does now (HTML):
   breaks the Markdown list into separate lists, so this filter counts the
   steps in order and tells each list which number to start at. Writers can
   type 1. for every step.
+- prereq, result, note, and warning: print a fixed label at the top of
+  the block ("Before you begin", "Result", "Note", "Warning"), so writers
+  don't type one.
 
 Still to come: `screen-loop` video, and the PDF (Typst) versions of each.
 ]]
@@ -57,6 +60,20 @@ local function number_steps(div)
     end
   end
   visit(div.content)
+  return div
+end
+
+-- Fixed labels for task blocks. Writers never type these.
+local labels = {
+  prereq = "Before you begin",
+  result = "Result",
+  note = "Note",
+  warning = "Warning",
+}
+
+local function label(div, text)
+  local p = pandoc.Para { pandoc.Strong { pandoc.Str(text) } }
+  div.content:insert(1, pandoc.Div({ p }, pandoc.Attr("", { "block-label" })))
   return div
 end
 
@@ -103,6 +120,11 @@ function Pandoc(doc)
   end }
   doc.blocks = doc.blocks:walk { Div = function(d)
     if d.classes:includes("pair") then return pair(d) end
+  end }
+  doc.blocks = doc.blocks:walk { Div = function(d)
+    for class, text in pairs(labels) do
+      if d.classes:includes(class) then return label(d, text) end
+    end
   end }
   return doc
 end

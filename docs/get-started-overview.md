@@ -4,7 +4,7 @@ type: concept
 description: MeshCore is a messaging system that runs on LoRa radios. You send messages from your own radio, and a network of repeaters carries them to other people.
 ---
 
-# How MeshCore works
+# MeshCore basics
 
 ## LoRa radios
 
@@ -25,7 +25,7 @@ As a new user, you'll most likely join a mesh that already exists. Other people 
 
 Anyone can set up a repeater, and the people who do usually use companions too. Each new repeater extends the network's reach. A local mesh is built and run by the people who use it.
 
-## How messages travel
+## Message flooding
 
 By default, MeshCore floods messages. Every repeater that hears a message rebroadcasts it, so the message spreads across the mesh in all directions. No one chooses the path in advance, and several copies can travel at once.
 
@@ -50,7 +50,7 @@ Alice and Bob each see the same conversation, with their own messages on the rig
 
 ![Alice and Bob each read and write messages in the app, on a phone connected to their own companion.](/media/get-started/overview-app.svg){alt="On the left, Alice's phone runs the MeshCore app and is connected to Alice's companion. The phone and companion are linked by Bluetooth. A message travels by LoRa from her companion into a local MeshCore network of repeaters, and out by LoRa to Bob's companion, which is linked by Bluetooth to his phone on the right. Both phones show the same conversation, with each person's own messages on the right."}
 
-## What this guide covers
+## Scope of this guide
 
 MeshCore carries text messages and small amounts of other data, such as telemetry: battery level, location, and sensor readings. The app does two jobs:
 

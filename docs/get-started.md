@@ -1,23 +1,26 @@
 ---
-id: get-started-setup
+id: get-started
 type: concept
 description: Getting on the mesh takes six steps, from getting a radio to joining your first channels. Each step builds on the one before it.
 ---
 
-# Set up your companion
+# Get started
+
+It helps to understand how MeshCore works before you start. Read [MeshCore
+basics](get-started-overview.md).
 
 By the end of these steps, your companion is on the air, people can see your name, and you can read and send messages in the Public channel and #test.
 
 ## The six steps
 
-1. **Get the hardware.** A LoRa radio that supports MeshCore, and an antenna.
-2. **Flash your radio.** Load companion firmware onto the radio from a computer.
-3. **Install the app.** Install the MeshCore app on the phone or computer you'll use for messaging.
-4. **Connect to your radio.** Connect the app to your companion by Bluetooth, Wi-Fi, or USB.
-5. **Configure your radio and identity.** Choose the region preset for your area, and set the name other people see. The app may walk you through this.
-6. **Set up initial channels.** Check that the Public channel is in your list, and join #test.
+1. **[Get the hardware](get-started-hardware.md).** A LoRa radio that supports MeshCore, and an antenna.
+2. **[Flash your radio](get-started-flash.md).** Load companion firmware onto the radio from a computer.
+3. **[Install the app](get-started-install.md).** Install the MeshCore app on the phone or computer you'll use for messaging.
+4. **[Connect to your radio](get-started-connect.md).** Connect the app to your companion by Bluetooth, Wi-Fi, or USB.
+5. **[Complete the companion setup](get-started-companion-setup.md).** Choose the region preset for your area, and set the name other people see. The app may walk you through this.
+6. **[Send a test message](get-started-test-message.md).** Join the #test channel, and send a message to check that your companion is on the air.
 
-## How the steps fit together
+## Step dependencies
 
 Each step sets up something the next one relies on:
 
@@ -26,11 +29,3 @@ Each step sets up something the next one relies on:
 - **The region preset decides who you can hear.** Radios on different presets can't hear each other. Your companion needs the same preset as the repeaters near you.
 - **Your name and key identify you.** Your companion has a public key that other companions use to recognize you, and a name that people see. You send an advert to announce both to the mesh.
 - **Channels are where messages appear.** Once you're on a channel, messages from other people show up as your companion hears them.
-
-## Example: say hello on #test
-
-After setup, you can send a first message. Open the Channels screen, tap **#test**, type `Hello world`, and send it. Your message appears in the conversation, and the app shows which repeaters relayed it.
-
-::: note
-No one may reply, especially on a quiet mesh. If the app shows that repeaters relayed your message, your companion is on the air.
-:::

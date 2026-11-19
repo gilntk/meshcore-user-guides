@@ -56,6 +56,12 @@ chosen. Desktop only; there are no phone breakpoints.
   margin-bottom: 0;
 }
 
+/* Fixed label at the top of prereq, result, note, and warning, added by the
+   layout filter. */
+.block-label > p {
+  margin-bottom: 0.25rem;
+}
+
 .prereq  { border-left-color: var(--bs-primary); }
 .result  { border-left-color: var(--bs-success); }
 .note    { border-left-color: var(--bs-info); }

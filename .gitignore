@@ -9,5 +9,8 @@ site/
 /media/*
 !/media/*/
 
+# Incoming screenshots waiting to be sorted into a chapter folder
+/media/incoming/
+
 /.quarto/
 **/*.quarto_ipynb

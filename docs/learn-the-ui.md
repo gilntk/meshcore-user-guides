@@ -7,7 +7,7 @@ description: >-
   The rest of this guide uses the names introduced here.
 ---
 
-# Learn the UI
+# App screens and controls
 
 ## The main screen {#main-screen}
 
@@ -79,6 +79,25 @@ Each row is one channel:
   menu for that channel.
 
 ![](/media/learn-the-ui/channels-screen.png){#fig:channels-screen alt="A phone screenshot of the Channels screen. Below the header and a search bar reading Search 2 Channels, two channels are listed at the top: Public, with a signal icon, and #test, with a hashtag icon. Each row shows the time of the latest message and has a three-dot menu on the right. The rest of the screen is empty. In the tab bar at the bottom, the Channels tab is highlighted."}
+:::
+
+### Conversation screen {#conversation-screen}
+
+::: pair
+When you open a channel, its conversation fills the screen. Messages work the
+way they do in other messaging apps:
+
+- Messages from other people appear on the left, with the sender's name and a
+  round icon showing their initial.
+- Your own messages appear on the right, in blue.
+- The composer at the bottom is where you enter a message and tap **Send**
+  (paper airplane).
+- The add button (⊕) at the left end of the composer lets you share things
+  such as your contact info or your current position.
+- To address someone, start your message with @ and their name, a common
+  convention in chat apps.
+
+![](/media/chat-with-users/channel-new-message.png){#fig:conversation-screen alt="The #test conversation. A sent message, Hello world, is on the right in blue, with Heard 1 Repeat under it. A message from John that says Test is on the left, next to a round green icon with the letter J. The composer runs along the bottom."}
 :::
 
 ### Map screen {#map-screen}
