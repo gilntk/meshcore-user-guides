@@ -3,8 +3,7 @@ id: manage-contacts
 type: concept
 description: >-
   The Contacts screen lists every node your radio knows about. That includes
-  other people's radios, and the repeaters, room servers, and sensors that
-  make up the mesh around you.
+  other people's radios, repeaters, room servers, and sensors.
 ---
 
 # Manage contacts

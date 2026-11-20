@@ -75,6 +75,12 @@ Write each step as an ordinary numbered-list item. You can type `1.` for
 every step; the build numbers them, and numbering continues across `pair`
 blocks inside `steps`.
 
+After the `result` block, a task can include subordinate procedures: short
+procedures that serve the same workflow, each under its own heading and
+written as a plain numbered list, not a `steps` block. Outside `steps`, number
+the steps yourself. See "Writing task topics" in
+`CONTENT-DEVELOPMENT-GUIDE.md` for when to use one.
+
 ## Blocks
 
 Most of a topic is plain Markdown. Use a fenced div (`:::`) only for these

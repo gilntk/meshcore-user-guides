@@ -57,6 +57,13 @@ A task walks the reader through doing one thing. Start from
   See `templates/task.md` for how this looks.
 - **Result:** what the reader has when they're done, such as "The channel
   appears in your Channels list."
+- **Subordinate procedures (optional):** a task has one main procedure, in
+  its `steps` block. It can also include short subordinate procedures that
+  serve the same workflow, such as another way to reach the same result.
+  Give each one its own heading and write it as a plain numbered list, not a
+  `steps` block. Number those steps yourself (`1.`, `2.`), since only the
+  `steps` block numbers them for you. If a procedure stands on its own, so a
+  reader might come looking for just that, make it a separate task topic.
 
 ## Files and structure
 
@@ -163,6 +170,11 @@ originals can be deleted from `media/incoming/`.
 Keep every working file in `media/incoming/`: originals, uncropped versions,
 recordings, and contact sheets. Only finished images that a topic uses go in
 `media/<chapter-slug>/`.
+
+To draw attention to one part of a screenshot, such as an open menu, fade
+the rest of the screen toward white. Don't darken it. A dark area prints as a
+large gray block that uses a lot of toner and turns muddy on grayscale
+printers.
 
 Insert phone screenshots as PNG. Inside a `pair`, leave out `width`; the
 stylesheet sizes them. Outside a `pair`, use `width=40%`, which keeps them

@@ -75,3 +75,13 @@ chosen. Desktop only; there are no phone breakpoints.
 #quarto-margin-sidebar {
   margin-top: 178px;
 }
+
+/* Table titles: Bootstrap puts captions under tables. Put them above, as a
+   left-aligned title, so stacked tables read as separate tables. */
+table caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 600;
+  color: inherit;
+  padding: 0 0 0.4rem;
+}

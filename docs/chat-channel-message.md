@@ -53,10 +53,10 @@ The following steps send a message to #test, the channel for test messages.
    and tap **Send** (paper airplane).
 
    Below your message, the **New Messages** divider marks messages you
-   haven't read yet. Here, it's a message from John. Messages from other
+   haven't read yet. Here, it's a message from Alice. Messages from other
    people show the sender's name above the text.
 
-![](/media/chat-with-users/channel-new-message.png){#fig:channel-message-sent alt="The #test conversation. On the right is a sent message, Hello world, with Heard 1 Repeat and a check mark under it. Below a New Messages divider is a message from John that says Test, with the time, 8 Hops, and 3-byte under it. The composer along the bottom says Send a message, with a counter reading 0/139 under it."}
+![](/media/chat-with-users/channel-new-message.png){#fig:channel-message-sent alt="The #test conversation. On the right is a sent message, Hello world, with Heard 1 Repeat and a check mark under it. Below a New Messages divider is a message from Alice that says Test, with the time, 8 Hops, and 3-byte under it. The composer along the bottom says Send a message, with a counter reading 0/139 under it."}
 :::
 
 ::::

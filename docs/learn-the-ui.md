@@ -97,7 +97,7 @@ way they do in other messaging apps:
 - To address someone, start your message with @ and their name, a common
   convention in chat apps.
 
-![](/media/chat-with-users/channel-new-message.png){#fig:conversation-screen alt="The #test conversation. A sent message, Hello world, is on the right in blue, with Heard 1 Repeat under it. A message from John that says Test is on the left, next to a round green icon with the letter J. The composer runs along the bottom."}
+![](/media/chat-with-users/channel-new-message.png){#fig:conversation-screen alt="The #test conversation. A sent message, Hello world, is on the right in blue, with Heard 1 Repeat under it. A message from Alice that says Test is on the left, next to a round green icon with the letter A. The composer runs along the bottom."}
 :::
 
 ### Map screen {#map-screen}
