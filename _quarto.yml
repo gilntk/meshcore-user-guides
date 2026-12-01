@@ -5,7 +5,11 @@ project:
 book:
   title: "MeshCore User Guide"
   chapters:
-    - index.md
+    - part: index.md
+      chapters:
+        - docs/revision-history.md
+        - docs/license.md
+        - docs/how-this-guide-was-made.md
     - part: docs/get-started.md
       chapters:
         - docs/get-started-overview.md

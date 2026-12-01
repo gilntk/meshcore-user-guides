@@ -1,6 +1,6 @@
 # License
 
-Copyright (c) 2026 Gil Why
+Copyright (c) 2026 Gil Yaker
 
 This project uses two licenses: one for its written content and one for
 its code.
@@ -19,7 +19,7 @@ You can copy, adapt, and share this material for any purpose, including
 commercially, as long as you give credit, link to the license, and say
 whether you changed it. To credit it, use:
 
-> MeshCore User Guides by Gil Why,
+> MeshCore User Guides by Gil Yaker,
 > https://github.com/gilntk/meshcore-user-guides, licensed under CC BY 4.0.
 
 ## Code: MIT
@@ -27,7 +27,7 @@ whether you changed it. To credit it, use:
 The publishing system is licensed under the MIT License, below. This
 covers `tools/`, `filters/`, `styles/`, `_quarto.yml`, and `.github/`.
 
-> Copyright (c) 2026 Gil Why
+> Copyright (c) 2026 Gil Yaker
 >
 > Permission is hereby granted, free of charge, to any person obtaining a
 > copy of this software and associated documentation files (the
