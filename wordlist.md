@@ -45,6 +45,8 @@ Add a term when the guides start using it, and give it a provenance.
 | flood advert | An advert that repeaters pass across the mesh. | official | Derived from **Advert Flood Routed**. |
 | contact | A node saved on the Contacts screen. | official | |
 | discovered node | A node the radio has heard an advert from but that isn't saved as a contact. | proposed | The app's menu item is **Discover Contacts**. |
+| Discover Contacts | The screen that lists adverts your radio has recently heard, so you can add nodes as contacts. Open it from the header's row menu (⋮) ▸ **Discover Contacts**. | official | Passive: it lists adverts the radio heard while the app was connected. Don't confuse it with **Discover Nearby Nodes**. |
+| Discover Nearby Nodes | The tool that sends a zero-hop discovery request and lists the nodes in direct range that answer. Open it from the header's row menu (⋮) ▸ **Tools ▸ Discover Nearby Nodes**, which opens the **Discover Nodes** screen with **Discover Repeaters** and **Discover Sensors**. | official | Only nodes with firmware that supports discovery answer (repeaters and room servers on 1.10.0 or later). Don't confuse it with **Discover Contacts**. |
 | contact type | Which kind of node a contact is: companion, repeater, room server, or sensor. | official | Lowercase in running text. |
 | companion | A person's radio running companion firmware, used with the app. | official | From "Companion firmware". Avoid "client", "chat node". |
 | repeater | A fixed node that relays packets to extend the mesh. | official | |

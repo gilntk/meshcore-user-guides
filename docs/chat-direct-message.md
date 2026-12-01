@@ -79,17 +79,17 @@ This is where direct messages get complicated:
 You don't have to wait for adverts to cross the mesh. You can also add
 someone yourself:
 
-- **From discovered nodes** — Your radio keeps a list of nodes it has heard
-  but not saved. Open the header's row menu (⋮), choose **Discover
-  Contacts**, and add the person from there.
-- **By QR code** — When you're together, one of you opens **My Contact
-  Code** from the header's row menu, and the other scans it with **Add
-  Contact ▸ Scan QR Code**.
+- **By QR code** — One of you opens **My Contact Code** from the header's
+  row menu (⋮). The other opens **Add Contact ▸ Scan QR Code** from the same
+  menu and points the camera at the code. If someone sends you a screenshot
+  of their code, tap the photo icon on the scan screen to choose it from
+  your photo library.
 - **From a contact link** — The other person copies their contact details
   as a link and sends it to you some other way, such as by text or email.
-  You import it with **Add Contact**.
+  Copy the link to your clipboard, then open **Add Contact** from the
+  header's row menu (⋮) and choose the option to import from the clipboard.
 
 Each of you still has to add the other.
 
-<!-- VERIFY: the Discover Contacts flow, and the Add Contact options for
-scanning a QR code and importing a link. -->
+<!-- VERIFY: the exact label of the Add Contact option that imports a
+contact link from the clipboard. -->

@@ -35,3 +35,13 @@ Each row on the Contacts screen shows one contact.
 | 4 | Last heard | When your radio last heard the contact's advert. |
 | 5 | Route | How your radio sends messages to the contact. **Flood** means your radio doesn't know a path yet, so messages spread across the whole mesh. **Direct** means your radio reaches the contact without going through a repeater. When your radio knows a longer path, this shows how many hops it takes instead, such as **3 hops**. |
 | 6 | Row menu | Opens the quick actions menu for the contact. |
+
+## How contacts get added {#contacts-added}
+
+When your radio hears a node's advert, the app adds that node to your
+Contacts screen. This is the auto-add behavior, and it's enabled by default.
+Leave it enabled as you're getting started. Later on you can customize this
+behavior on the **Contact Settings** screen.
+
+You can also choose which nodes become contacts and add nodes yourself from
+**Discover Contacts** in the header's row menu (⋮).
