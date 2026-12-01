@@ -128,6 +128,60 @@ When something needs checking against the app, start the comment with
 `VERIFY:`. Run `grep -rn "VERIFY:" docs` before a release; none should
 remain.
 
+## Writing style
+
+### Commas before "and"
+
+Use a comma before a coordinating conjunction, such as *and*, *but*, or
+*or*, when it joins 2 independent clauses. Don't use a comma when the
+conjunction joins 2 parts of a single clause, such as a compound
+predicate or a compound object.
+
+The following examples show 1 sentence that takes a comma and 2 that
+don't:
+
+- **Independent clauses (comma):** The app saves the message, and it
+  retries if delivery fails.
+- **Compound predicate (no comma):** The app saves the message and
+  retries if delivery fails.
+- **Compound object (no comma):** Chooses which contacts appear on the
+  map and how they're shown.
+
+When *and* joins 2 commands, they share an understood "you", so treat
+them as a compound predicate and leave the comma out: Tap **Save** and
+wait for the checkmark. Add a comma only when the commands are long enough
+that a pause helps the reader.
+
+In a list of 3 or more items, use the serial comma: repeaters, room
+servers, and other users.
+
+### Numbers
+
+Write numbers as numerals, including 0 through 9, so readers can match
+them to what's on the screen. Write 3 buttons, not three buttons.
+
+### Punctuation and quotation marks
+
+Put commas and periods outside quotation marks that surround literal text,
+such as a label or a value.
+
+- **Right:** the button labeled "Save".
+- **Wrong:** the button labeled "Save."
+
+Better still, use **bold** for labels and `code` for raw values, so no
+quotation marks are needed.
+
+### Example people
+
+Use Alice and Bob as the example people in text and screenshots, never
+real users' names.
+
+### Pointing back
+
+When you point back to an idea you just stated, use "this", not "that",
+which suggests distance. Better still, name the idea again instead of
+using a vague pointer.
+
 ## Images
 
 Images go in `media/<chapter-slug>/` and are inserted with an ID and alt

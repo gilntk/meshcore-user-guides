@@ -28,7 +28,11 @@ book:
       chapters:
         - docs/contacts-find.md
         - docs/contacts-favorites.md
-    - docs/view-the-map.md
+    - part: docs/view-the-map.md
+      chapters:
+        - docs/map-find.md
+        - docs/map-change-base-map.md
+        - docs/map-set-position.md
 
 # Chapter numbers are off until the chapter structure is settled.
 number-sections: false

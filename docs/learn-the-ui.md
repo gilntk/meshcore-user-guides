@@ -120,11 +120,13 @@ On this screen the search bar has no filter button and only searches
 contact names. The filter is one of the map controls, the round buttons
 along the right edge:
 
+- **My location** (crosshair): move the map to your current location.
 - **Filter** (funnel): choose which contacts appear on the map.
 - **Layers** (stacked squares): choose the base map.
-- **Refresh** (circular arrow): zoom the map out.
+- **Refresh** (circular arrow): zoom out to show every contact that has a
+  location.
 
-![](/media/learn-the-ui/map-screen.png){#fig:map-screen alt="A phone screenshot of the Map screen. Below the header and a search bar reading Search 222 Nodes, a map of the northeastern United States and southern Quebec fills the screen. Numbered circles group nearby nodes, and tower icons mark single repeaters. Three round buttons run down the right edge, just above the tab bar, where the Map tab is highlighted."}
+![](/media/view-the-map/map-screen-clusters.png){#fig:map-screen alt="A phone screenshot of the Map screen. Below the header and a search bar reading Search 293 Nodes, a map of New England, New York, and southern Quebec fills the screen. Numbered circles group nearby nodes, and a single repeater icon has a blurred label. 4 round buttons run down the right edge, just above the tab bar, where the Map tab is highlighted."}
 :::
 
 ## Interact with the MeshCore app {#interact}
