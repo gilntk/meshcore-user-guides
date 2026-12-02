@@ -4,6 +4,7 @@ project:
 
 book:
   title: "MeshCore User Guide"
+  author: "Gil Yaker"
   chapters:
     - part: index.md
       chapters:
@@ -49,3 +50,8 @@ format:
     theme: cosmo
     css: styles/style.css
     toc-title: "On this page"
+  typst:
+    papersize: us-letter
+    font-paths: [pdf/fonts]
+    template-partials:
+      - pdf/typst-show.typ

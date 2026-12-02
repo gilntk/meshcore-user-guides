@@ -10,8 +10,6 @@ description: >-
 
 # License
 
-Copyright © 2026 Gil Yaker
-
 ## Writing and media {#license-writing}
 
 The text and screenshots in this guide are licensed under the

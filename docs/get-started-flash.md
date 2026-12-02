@@ -84,7 +84,7 @@ in Chromium-based browsers. -->
    and click **Connect**. The prompt looks different on each operating
    system. This one is from Windows.
 
-![](/media/get-started/flash-serial-port.png){#fig:flash-serial-port alt="The browser's prompt on Windows that the flasher wants to connect to a serial port, listing the radio's USB port, with Connect and Cancel buttons."}
+![](/media/get-started/flash-serial-port.png){#fig:flash-serial-port pdf-width="60%" alt="The browser's prompt on Windows that the flasher wants to connect to a serial port, listing the radio's USB port, with Connect and Cancel buttons."}
 :::
 
 ::: pair

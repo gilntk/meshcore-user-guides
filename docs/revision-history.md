@@ -10,8 +10,8 @@ description: >-
 
 # Revision history
 
-| Date | Changes |
-|------------------|--------------------------------------------------------|
-| December 1, 2026 | Initial release. Covers the MeshCore app through version 1.51.1. |
+| Date | Changes | GitHub tag |
+|------------------|--------------------------------------------------------|------------|
+| December 1, 2026 | Initial release. Covers the MeshCore app through version 1.51.1. | v1 |
 
 : Revision history
