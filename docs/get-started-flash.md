@@ -71,13 +71,13 @@ in Chromium-based browsers. -->
 
 ::: pair
 1. Leave the latest firmware version selected, and select **Erase
-   Flash**. For a first installation, this clears whatever was on the
+   device**. For a first installation, this clears whatever was on the
    radio before.
 
 ![](/media/get-started/flash-choose-version.png){#fig:flash-choose-version alt="The firmware version screen for the selected device, with the latest version selected and a link to its release notes."}
 :::
 
-1. Click **Flash**.
+1. Click **Flash!**.
 
 ::: pair
 1. When your browser asks to connect to a serial port, select your radio
@@ -102,9 +102,6 @@ in Chromium-based browsers. -->
 
 1. Unplug the radio from the cable and turn it on. The first startup takes
    a few minutes.
-
-<!-- VERIFY: flasher's wording for the version choice, Erase Flash, Flash,
-and Close. -->
 
 ::::
 

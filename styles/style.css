@@ -82,3 +82,10 @@ table caption {
   color: inherit;
   padding: 0 0 0.4rem;
 }
+
+/* Download PDF link on the About this guide page (index.md). The link and
+   the sentence before it are a raw HTML block, so they appear only on the
+   website, not in the PDF. */
+.pdf-download-center {
+  text-align: center;
+}

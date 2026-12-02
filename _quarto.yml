@@ -5,6 +5,11 @@ project:
 book:
   title: "MeshCore User Guide"
   author: "Gil Yaker"
+  # PDF download links: an icon next to the title at the top of the
+  # sidebar (built in), and an icon with "Download PDF" at the bottom.
+  downloads: [pdf]
+  sidebar:
+    footer: '<a href="/MeshCore-User-Guide.pdf" class="pdf-download"><i class="bi bi-file-pdf"></i> Download PDF</a>'
   chapters:
     - part: index.md
       chapters:
