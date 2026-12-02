@@ -24,5 +24,5 @@ paragraphs, headings, and lists, plus exactly one screenshot.
 :::
 
 ::: note
-A note, if the topic needs one. Use `tip` or `warning` the same way.
+A note, if the topic needs one. Use `warning` the same way.
 :::

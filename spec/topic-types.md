@@ -92,8 +92,7 @@ blocks:
 | `steps` | The procedure in a task. | Tasks only, at the top level. |
 | `prereq` | Prerequisites. | Tasks only, at the top level. |
 | `result` | The outcome of the procedure. | Tasks only, at the top level. |
-| `note` | Information the reader should notice. | Anywhere. |
-| `tip` | A helpful shortcut or alternative. | Anywhere. |
+| `note` | Information the reader should notice, including tips and shortcuts. | Anywhere. |
 | `warning` | Something that can cause a problem or lose data. | Anywhere. |
 | `screen-loop` | A short looping clip showing an action. The PDF shows its last frame. | Anywhere; usually inside `pair`. |
 
@@ -115,6 +114,18 @@ The Contacts screen lists your contacts.
 Everything in a `pair` except the screenshot is its text: paragraphs,
 headings, lists, or steps. The column widths come from the stylesheet, so
 don't set a `width` on the image.
+
+In the PDF, a phone screenshot sits beside its text in the same 60/40
+columns. A wider screenshot, such as a desktop browser window, goes below
+its text, centered, at 75% of the page width. If a wider screenshot looks
+too big at 75%, set its PDF width with `pdf-width`:
+
+```markdown
+![](/media/get-started/flash-serial-port.png){#fig:flash-serial-port pdf-width="60%" alt="The browser's prompt to connect to a serial port..."}
+```
+
+`pdf-width` changes only the PDF, and only for a wider screenshot. A phone
+screenshot always uses the 40% column.
 
 ### screen-loop
 

@@ -29,6 +29,9 @@ What it does in the PDF (Typst):
   paragraph before it.
 - Part headings: moves the ## and deeper headings in a part file (a
   section such as Get started) down one level. See part_headings below.
+- Topic links: points links to other topics (such as
+  get-started-companion-setup.md) at the topic's title in the PDF. See
+  topic_links below.
 
 - prereq, result, note, and warning: a labeled block with a colored rule
   down the left side (labeled-block in pdf/typst-show.typ).
@@ -213,6 +216,58 @@ function part_headings(blocks)
   end }
 end
 
+-- In the PDF, Quarto turns a link to another topic (such as
+-- get-started-companion-setup.md) into a link to that topic's title only
+-- when the topic comes earlier in the book. A link to a later topic stays a
+-- link to the .md file, and the PDF viewer reports it as an invalid
+-- address. topic_links points every such link at the topic's title, or at
+-- the heading named after the #, so links work in both directions. A part
+-- file's title gets no label from Quarto, so part_labels adds one.
+local title_ids = {}
+
+local function title_id(file)
+  if title_ids[file] ~= nil then return title_ids[file] end
+  local dir = (quarto and quarto.project and quarto.project.directory) or "."
+  local id = false
+  for _, path in ipairs { dir .. "/docs/" .. file, dir .. "/" .. file } do
+    local f = io.open(path, "r")
+    if f then
+      local doc = pandoc.read(f:read("a"), "markdown")
+      f:close()
+      for _, b in ipairs(doc.blocks) do
+        if b.t == "Header" and b.level == 1 then id = b.identifier break end
+      end
+      break
+    end
+  end
+  title_ids[file] = id
+  return id
+end
+
+function topic_links(blocks)
+  return blocks:walk { Link = function(l)
+    local file, anchor = l.target:match("^([%w%-_]+%.md)#?(.*)$")
+    if not file then return nil end
+    local id = (anchor ~= "" and anchor) or title_id(file)
+    if id then
+      l.target = "#" .. id
+      return l
+    end
+  end }
+end
+
+function part_labels(blocks)
+  return blocks:walk { Div = function(d)
+    if not d.classes:includes("quarto-book-part") then return nil end
+    for i, b in ipairs(d.content) do
+      if b.t == "Header" and b.level == 1 and b.identifier ~= "" then
+        d.content:insert(i + 1, pandoc.RawBlock("typst", "#metadata(none) <" .. b.identifier .. ">"))
+        return d
+      end
+    end
+  end }
+end
+
 function Pandoc(doc)
   local id = doc.meta.id and stringify(doc.meta.id) or nil
   local desc = doc.meta.description
@@ -248,6 +303,8 @@ function Pandoc(doc)
   if quarto and quarto.doc.is_format("typst") then
     doc.blocks = keep_with_previous(doc.blocks)
     doc.blocks = part_headings(doc.blocks)
+    doc.blocks = part_labels(doc.blocks)
+    doc.blocks = topic_links(doc.blocks)
   end
   doc.blocks = doc.blocks:walk { Div = function(d)
     for class, text in pairs(labels) do

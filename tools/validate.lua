@@ -25,9 +25,9 @@ end
 
 local VOCAB = {
   pair = true, steps = true, prereq = true, result = true,
-  note = true, tip = true, warning = true, ["screen-loop"] = true,
+  note = true, warning = true, ["screen-loop"] = true,
 }
-local VOCAB_LIST = "pair, steps, prereq, result, note, tip, warning, screen-loop"
+local VOCAB_LIST = "pair, steps, prereq, result, note, warning, screen-loop"
 local TASK_ONLY = { prereq = true, steps = true, result = true }
 local TYPES = { concept = true, task = true }
 

@@ -39,7 +39,6 @@ chosen. Desktop only; there are no phone breakpoints.
 .prereq,
 .result,
 .note,
-.tip,
 .warning {
   border-left: 4px solid var(--bs-secondary);
   background: var(--bs-tertiary-bg);
@@ -51,7 +50,6 @@ chosen. Desktop only; there are no phone breakpoints.
 .prereq > :last-child,
 .result > :last-child,
 .note > :last-child,
-.tip > :last-child,
 .warning > :last-child {
   margin-bottom: 0;
 }
@@ -65,7 +63,6 @@ chosen. Desktop only; there are no phone breakpoints.
 .prereq  { border-left-color: var(--bs-primary); }
 .result  { border-left-color: var(--bs-success); }
 .note    { border-left-color: var(--bs-info); }
-.tip     { border-left-color: var(--bs-success); }
 .warning { border-left-color: var(--bs-warning); }
 
 /* Right sidebar: start the "On this page" list level with the page's

@@ -83,12 +83,12 @@ A task walks the reader through doing one thing. Start from
 
 ## General authoring
 
-### Notes, tips, and warnings
+### Notes and warnings
 
 Use these to set a short piece of text apart from the flow of the topic:
 
-- **Note** — Something worth knowing that isn't part of the main path.
-- **Tip** — A shortcut or an easier way to do something.
+- **Note** — Something worth knowing that isn't part of the main path,
+  including a shortcut or an easier way to do something.
 - **Warning** — Something that can lose data or cause a problem the reader
   can't easily undo.
 
@@ -96,7 +96,7 @@ Keep each one to a sentence or two, and use them sparingly, so they still
 stand out.
 
 Each one is a fenced div, a block that Pandoc Markdown provides. Write it
-like this, with `note`, `tip`, or `warning` after the opening colons:
+like this, with `note` or `warning` after the opening colons:
 
 ```
 ::: note

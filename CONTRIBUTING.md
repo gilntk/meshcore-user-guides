@@ -36,7 +36,7 @@ Pandoc Markdown instead of XML. The schema's job is done by
 | `<steps>`, `<step>` | A `::: steps` block holding a numbered list. Each list item is one step. Type `1.` for every step; the build numbers them. |
 | `<cmd>`, `<info>`, `<stepresult>` | No separate elements. The step's first sentence is the action; any further sentences or paragraphs in the list item are the extra information. |
 | `<result>` | A `::: result` block. |
-| `<note type="note">`, `"tip"`, `"caution"` | `::: note`, `::: tip`, `::: warning`. |
+| `<note type="note">`, `"tip"`, `"caution"` | `::: note` for notes and tips, `::: warning` for cautions. |
 | `<fig>`, `<image>` with `<alt>` | A Markdown image with an `alt` attribute. |
 | `<object>` (video) | A `::: screen-loop` block. |
 | No equivalent | A `::: pair` block: text on the left, one screenshot on the right. |
