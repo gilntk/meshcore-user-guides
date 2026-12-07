@@ -1,0 +1,52 @@
+# Publish the MeshCore User Guide to Netlify.
+#
+# Runs when a GitHub release is published, or when you click
+# "Run workflow" on the Actions tab. A plain commit doesn't publish.
+#
+# Needs two repository secrets (Settings > Secrets and variables > Actions):
+#   NETLIFY_SITE_ID     the Site ID of this guide's Netlify site (meshcore-ug)
+#   NETLIFY_AUTH_TOKEN  your Netlify personal access token
+
+name: Publish
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+# Only one publish at a time. A newer run waits for the current one.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Install Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          # Pin to the version you build with locally (run: quarto --version).
+          version: 1.11.9
+
+      - name: Validate topics
+        run: ./tools/validate-topic-files
+
+      - name: Render the website and PDF
+        run: quarto render
+
+      - name: Deploy to Netlify
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          npm install -g netlify-cli
+          # "site" is the output-dir set in _quarto.yml.
+          netlify deploy --prod --dir=site \
+            --message "Release ${{ github.event.release.tag_name || 'manual run' }}"
