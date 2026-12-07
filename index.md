@@ -24,7 +24,7 @@ screenshots.
 ```{=html}
 <p>We have provided a PDF download of this user guide for your convenience,
 especially helpful if you're setting things up with no internet access.</p>
-<p class="pdf-download-center"><a href="MeshCore-User-Guide.pdf"><i class="bi bi-file-pdf"></i> Download PDF</a></p>
+<p class="pdf-download-center"><a href="MeshCore-User-Guide.pdf" data-goatcounter-click="pdf-about-page"><i class="bi bi-file-pdf"></i> Download PDF</a></p>
 ```
 
 MeshCore goes as deep as you want it to. The protocol and firmware are open

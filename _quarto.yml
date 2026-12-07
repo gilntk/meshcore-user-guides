@@ -9,7 +9,7 @@ book:
   # sidebar (built in), and an icon with "Download PDF" at the bottom.
   downloads: [pdf]
   sidebar:
-    footer: '<a href="/MeshCore-User-Guide.pdf" class="pdf-download"><i class="bi bi-file-pdf"></i> Download PDF</a>'
+    footer: '<a href="/MeshCore-User-Guide.pdf" class="pdf-download" data-goatcounter-click="pdf-sidebar-footer"><i class="bi bi-file-pdf"></i> Download PDF</a>'
   chapters:
     - part: index.md
       chapters:
@@ -55,6 +55,22 @@ format:
     theme: cosmo
     css: styles/style.css
     toc-title: "On this page"
+    include-in-header:
+      text: |
+        <script data-goatcounter="https://meshcore.goatcounter.com/count"
+                async src="//gc.zgo.at/count.js"></script>
+    include-after-body:
+      text: |
+        <script>
+          // Count clicks on Quarto's built-in PDF icon next to the book title.
+          document.querySelectorAll('a.quarto-navigation-tool[href$=".pdf"]').forEach(function (a) {
+            a.addEventListener('click', function () {
+              if (window.goatcounter && window.goatcounter.count) {
+                window.goatcounter.count({ path: 'pdf-sidebar-icon', title: 'PDF download', event: true });
+              }
+            });
+          });
+        </script>
   typst:
     papersize: us-letter
     font-paths: [pdf/fonts]
