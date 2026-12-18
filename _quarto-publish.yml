@@ -1,0 +1,8 @@
+# Settings used only for publishing builds: quarto render --profile publish
+# (the publish workflow does this). Kept out of _quarto.yml because
+# llms-txt makes quarto preview reload to the first page whenever you
+# open another page.
+book:
+  # LLM-friendly output (Quarto 1.9+): llms.txt at the site root and a
+  # .llms.md copy beside each HTML page.
+  llms-txt: true

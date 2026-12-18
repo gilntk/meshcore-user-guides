@@ -39,7 +39,8 @@ jobs:
         run: ./tools/validate-topic-files
 
       - name: Render the website and PDF
-        run: quarto render
+        # The publish profile adds _quarto-publish.yml (llms.txt output).
+        run: quarto render --profile publish
 
       - name: Deploy to Netlify
         env:
