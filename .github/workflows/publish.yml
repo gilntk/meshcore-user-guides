@@ -19,8 +19,9 @@ concurrency:
   group: publish
   cancel-in-progress: false
 
+# contents: write lets the workflow attach the PDF to the release.
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   publish:
@@ -41,6 +42,23 @@ jobs:
       - name: Render the website and PDF
         # The publish profile adds _quarto-publish.yml (llms.txt output).
         run: quarto render --profile publish
+
+      - name: Attach the PDF to the GitHub release
+        # The PDF is downloaded from the GitHub release, not from Netlify
+        # (see _redirects). On a release, attach it to that release. On a
+        # manual run, replace the copy on the latest release.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.release.tag_name }}"
+          if [ -z "$TAG" ]; then
+            TAG=$(gh release view --json tagName --jq .tagName)
+          fi
+          gh release upload "$TAG" site/MeshCore-User-Guide.pdf --clobber
+
+      - name: Keep the PDF out of the Netlify deploy
+        # Without the file, Netlify follows the redirect in _redirects.
+        run: rm site/MeshCore-User-Guide.pdf
 
       - name: Deploy to Netlify
         env:

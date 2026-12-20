@@ -1,6 +1,9 @@
 project:
   type: book
   output-dir: site
+  # Copied into site/ as is. _redirects sends the PDF link to GitHub.
+  resources:
+    - _redirects
 
 book:
   title: "MeshCore User Guide"

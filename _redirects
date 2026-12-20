@@ -1,0 +1,8 @@
+# Netlify redirect rules. Quarto copies this file into site/ (see
+# project: resources in _quarto.yml).
+#
+# The PDF isn't deployed to Netlify. The publish workflow attaches it to
+# the GitHub release, and this rule sends requests for it there, so the
+# download links and any shared links keep working without using the
+# Netlify bandwidth allowance. "latest" is the newest published release.
+/MeshCore-User-Guide.pdf  https://github.com/gilntk/meshcore-user-guides/releases/latest/download/MeshCore-User-Guide.pdf  302
