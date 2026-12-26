@@ -33,10 +33,12 @@ book:
       chapters:
         - docs/chat-join-channel.md
         - docs/chat-channel-message.md
+        - docs/chat-channel-message-parts.md
         - docs/chat-create-private-channel.md
         - docs/chat-direct-message.md
         - docs/chat-room.md
-        - docs/chat-channel-message-parts.md
+        - docs/chat-all-chats.md
+        - docs/chat-delete-history.md
     - part: docs/manage-contacts.md
       chapters:
         - docs/contacts-find.md

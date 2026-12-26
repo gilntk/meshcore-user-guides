@@ -2,9 +2,11 @@
 id: chat-channel-message-parts
 type: concept
 description: >-
-  A channel message carries more than its text. Around each message, the app
-  shows who sent it, when, and how it got to you. Touch and hold a message,
-  and you get more details and a set of actions.
+  As you read channel messages, you'll notice additional surrounding
+  information. Individual channel messages are annotated with information
+  about the message itself, separate from the content. To get more details
+  about a single message, touch and hold its text bubble, and the app shows
+  more details and actions.
 ---
 
 # Parts of a channel message
