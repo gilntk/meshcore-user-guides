@@ -1,0 +1,30 @@
+# The Mesh Primer site's header and footer, copied from _quarto.yml in the
+# mesh-primer repo. Temporary: when the site's copy changes, change this too.
+#
+# Links to site pages start with /../ because Quarto treats / as the top
+# of this guide. They work only when the guide is served at /user-guide/.
+book:
+  favicon: images/favicon.svg
+  navbar:
+    title: "Mesh Primer"
+    logo: images/logo.svg
+    logo-alt: "Mesh Primer logo"
+    logo-href: /../index.html
+    search: true
+    left:
+      - text: Documentation
+        menu:
+          - text: User Guide
+            href: index.md
+      - href: /../resources.html
+        text: Resources
+      - href: /../about.html
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/gilntk/mesh-primer
+        aria-label: GitHub repository
+  page-footer:
+    left: "Maintained by Gil Yaker"
+    center: "Content [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), code [MIT](https://github.com/gilntk/mesh-primer/blob/main/LICENSE)"
+    right: "[Not an official MeshCore project.](/../about.html)"

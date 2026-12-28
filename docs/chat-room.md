@@ -27,8 +27,9 @@ The following steps log you in to a chat room and post your first message.
 
 :::: steps
 
-1. Identify the chat room you want to access on the Contacts screen. You can
-   use the filter (funnel icon) to help.
+1. Identify the chat room you want to access on the Contacts screen. To only
+   view chat rooms from your complete list of contacts, tap the filter
+   (funnel icon) in the search bar and choose **Room Servers**.
 
 ::: pair
 1. Tap the chat room you want to join. This example uses Main St Chat Room.

@@ -56,7 +56,7 @@ name.
 2. Choose the filter and sort options you want, or keep the ones already
    selected.
 
-![](/media/manage-contacts/contacts-filter.png){#fig:contacts-filter alt="The Contacts screen with the filter menu open over the list. Under Order, Heard Recently is selected, and the other options are A-Z and Latest Messages. Under Filter, All is selected, and the other options are Favourites, Users, Repeaters, Room Servers, and Sensors. Behind the menu, the list shows repeaters, the Riverside Club Chat Room, and a companion named Alice."}
+![](/media/manage-contacts/contacts-filter.png){#fig:contacts-filter alt="The Contacts screen with the filter menu open over the list. Under Order, Heard Recently is selected, and the other options are A-Z and Latest Messages. Under Filter, All is selected, and the other options are Favourites, Users, Repeaters, Room Servers, and Sensors. Behind the menu, the faded list shows repeaters, chat rooms, and a companion named Alice."}
 :::
 
 ::: note

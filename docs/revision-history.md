@@ -13,11 +13,13 @@ description: >-
 +--------------------+--------------------------------------------------------------+--------------+
 | Date               | Changes                                                      | GitHub tag   |
 +====================+==============================================================+==============+
-|                    | Covers the MeshCore app through version 1.52.0.              |              |
+| December 28, 2026  | Covers the MeshCore app through version 1.52.0.              | v2           |
 |                    |                                                              |              |
 |                    | - Adds [All chats at a glance](chat-all-chats.md) to         |              |
 |                    |   document the new Chats screen                              |              |
 |                    | - Adds [Delete message history](chat-delete-history.md) page |              |
+|                    | - Adds [Save and restore your                                |              |
+|                    |   config](config-backup-restore.md) page                     |              |
 |                    | - Updates [Chat with users](chat-with-users.md) to compare 4 |              |
 |                    |   ways to chat, including private channels                   |              |
 +--------------------+--------------------------------------------------------------+--------------+

@@ -33,7 +33,7 @@ Contacts screen.
 ::: pair
 1. In the row menu, select **Favourite**.
 
-![](/media/manage-contacts/contacts-favorite-menu.png){#fig:contacts-favorite-menu alt="The Contacts screen with a contact's row menu open. The menu lists Details, Share, Set Path, Reset Path, Ping (Zero Hop), Trace Path, Remove Contact, and Favourite, with an empty checkbox beside Favourite, which is outlined. Behind the menu, the faded list shows repeaters and a companion named Alice."}
+![](/media/manage-contacts/contacts-favorite-menu.png){#fig:contacts-favorite-menu alt="The Contacts screen with the row menu open for a companion named Alice. The menu lists Details, Share, Set Path, Reset Path, Remove Contact, and Favourite, with an empty checkbox beside Favourite, which is outlined. Behind the menu, the faded list shows Alice and several repeaters."}
 :::
 
 ::::
@@ -47,11 +47,11 @@ time you open the contact's row menu, **Favourite** is checked.
 
 ::: pair
 Tap the filter (funnel icon) in the search bar, and choose **Favourites**.
-The search bar counts only your favorites, such as **Search 3
+The search bar counts only your favorites, such as **Search 4
 Favourites**. See [Filter and sort your
 contacts](contacts-find.md#sort-filter-contacts).
 
-![](/media/manage-contacts/contacts-favorites-filtered.png){#fig:contacts-favorites-filtered alt="The Contacts screen filtered to favorites. The search bar reads Search 3 Favourites, and the filter icon shows a red dot. The list shows Town Hall RPT, Water Tower RPT, and Alice, each with a small orange star on its icon."}
+![](/media/manage-contacts/contacts-favorites-filtered.png){#fig:contacts-favorites-filtered alt="The Contacts screen filtered to favorites. The search bar reads Search 4 Favourites, and the filter icon shows a red dot. The list shows Town Hall RPT, Alice, Water Tower RPT, and Bob, each with a small orange star on its icon."}
 :::
 
 ## Remove a favorite {#remove-favorite}

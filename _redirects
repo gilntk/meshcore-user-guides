@@ -6,3 +6,11 @@
 # download links and any shared links keep working without using the
 # Netlify bandwidth allowance. "latest" is the newest published release.
 /MeshCore-User-Guide.pdf  https://github.com/gilntk/meshcore-user-guides/releases/latest/download/MeshCore-User-Guide.pdf  302
+
+# The publish workflow puts the guide in /user-guide/. A missing page
+# there gets the 404 page.
+/user-guide/*  /404.html  404
+
+# Send everything else, such as links shared since v1, to the same page
+# on the Mesh Primer site.
+/*  https://meshprimer.com/user-guide/:splat  301

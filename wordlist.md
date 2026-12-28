@@ -26,11 +26,12 @@ Add a term when the guides start using it, and give it a provenance.
 | phone | The iOS or Android device running the app. | proposed | Use for tablets too. |
 | node | Any radio on the mesh: yours, another person's, a repeater, a room server, or a sensor. | convention | |
 | mesh | The network formed by all the nodes in range of each other. | convention | Lowercase. |
-| header | The row across the top of the Contacts, Channels, and Map screens. Shows the radio's name and battery level and holds the advert icon, Settings icon, and row menu. | local | Not present on every screen in the app. |
+| header | The row across the top of the Chats, Contacts, Channels, and Map screens. Shows the radio's name and battery level and holds the advert icon, Settings icon, and row menu. | local | Not present on every screen in the app. |
 | search bar | The search field on the main screens. | local | Which screens show it and what it searches are not yet confirmed. |
 | content area | The middle of the main screen, showing whichever screen is chosen in the tab bar. | local | |
-| tab bar | The row at the bottom of the main screen that switches between the Contacts, Channels, and Map screens. | local | Each button on it is a tab. Avoid "bottom menu", "navigation bar". |
+| tab bar | The row at the bottom of the main screen that switches between the Chats, Contacts, Channels, and Map screens. | local | Each button on it is a tab. Avoid "bottom menu", "navigation bar". |
 | contact's details screen | The screen that opens when you tap a contact's row on the Contacts screen. | local | No header on this screen. |
+| Chats screen | The screen listing every chat that contains at least 1 message, including channels, direct messages, and chat rooms. | local | Tab labeled **Chats** (official). Same screen/tab distinction as Contacts screen. |
 | Contacts screen | The screen listing saved contacts. | local | The tab is labeled **Contacts** (official). The app's release notes say "Contacts tab"; this guide calls the view a screen and the button a tab. |
 | Channels screen | The screen listing joined channels. | local | Tab labeled **Channels** (official). Same screen/tab distinction as Contacts screen. |
 | Map screen | The screen showing the locations of contacts that share one. | local | Tab labeled **Map** (official). Different from **Internet Map** in the header's row menu. |

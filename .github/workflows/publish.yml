@@ -60,12 +60,21 @@ jobs:
         # Without the file, Netlify follows the redirect in _redirects.
         run: rm site/MeshCore-User-Guide.pdf
 
+      - name: Move the guide into the user-guide folder
+        # Mesh Primer fetches pages from /user-guide/ on this Netlify site.
+        # Every other address redirects to meshprimer.com (see _redirects).
+        # _redirects and 404.html have to stay at the top level.
+        run: |
+          mkdir deploy
+          mv site/_redirects site/404.html deploy/
+          mv site deploy/user-guide
+
       - name: Deploy to Netlify
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
         run: |
           npm install -g netlify-cli
-          # "site" is the output-dir set in _quarto.yml.
-          netlify deploy --prod --dir=site \
+          # The "deploy" folder comes from the step above.
+          netlify deploy --prod --no-build --dir=deploy \
             --message "Release ${{ github.event.release.tag_name || 'manual run' }}"

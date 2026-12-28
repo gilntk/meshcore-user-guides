@@ -1,17 +1,26 @@
 project:
   type: book
   output-dir: site
-  # Copied into site/ as is. _redirects sends the PDF link to GitHub.
+  # Copied into site/ as is. _redirects sends the PDF link to GitHub and
+  # old links to meshprimer.com. 404.html is the "Page not found" page.
   resources:
     - _redirects
+    - 404.html
+
+# The Mesh Primer site's header and footer.
+metadata-files:
+  - _site-chrome.yml
 
 book:
   title: "MeshCore User Guide"
+  # The guide's public address, on the Mesh Primer site.
+  site-url: https://meshprimer.com/user-guide
   author: "Gil Yaker"
   # PDF download links: an icon next to the title at the top of the
   # sidebar (built in), and an icon with "Download PDF" at the bottom.
   downloads: [pdf]
   sidebar:
+    header: "[MeshCore User Guide](/index.md)"
     footer: '<a href="/MeshCore-User-Guide.pdf" class="pdf-download" data-goatcounter-click="pdf-sidebar-footer" data-goatcounter-title="Download MeshCore User Guide PDF"><i class="bi bi-file-pdf"></i> Download PDF</a>'
   chapters:
     - part: index.md
@@ -48,6 +57,8 @@ book:
         - docs/map-find.md
         - docs/map-change-base-map.md
         - docs/map-set-position.md
+    # Placement not decided yet.
+    - docs/config-backup-restore.md
 
 # Chapter numbers are off until the chapter structure is settled.
 number-sections: false
@@ -60,8 +71,14 @@ format:
     theme: cosmo
     css: styles/style.css
     toc-title: "On this page"
+    # Tells search engines to index the meshprimer.com address.
+    canonical-url: true
     include-in-header:
       text: |
+        <link rel="apple-touch-icon" href="/../images/apple-touch-icon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
         <script data-goatcounter="https://meshcore.goatcounter.com/count"
                 async src="//gc.zgo.at/count.js"></script>
     include-after-body:

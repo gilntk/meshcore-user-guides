@@ -74,7 +74,7 @@ hears them, sometimes within seconds and sometimes after a few minutes. A
 number on the channel shows how many you haven't read. Tap **#test** to
 read them.
 
-![](/media/get-started/test-channels-unread.png){#fig:test-channels-unread alt="The Channels screen listing Public and #test. The #test row shows a red badge with the number 1, and the Channels tab in the tab bar shows the same badge."}
+![](/media/get-started/test-channels-unread.png){#fig:test-channels-unread alt="The Channels screen listing Public and #test. The #test row shows a red badge with the number 1, and the Chats tab in the tab bar shows the same badge."}
 :::
 
 To learn more about channels, direct messages, and chat rooms, see [Chat

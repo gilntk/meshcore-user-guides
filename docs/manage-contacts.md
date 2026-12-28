@@ -25,16 +25,19 @@ shows which type it is.
 
 Each row on the Contacts screen shows one contact.
 
-![](/media/manage-contacts/contact-row-annotated.png){#fig:contact-row-parts width=60% alt="A close-up of one row on the Contacts screen, with six parts outlined and numbered. 1 is the group icon on the left. 2 is the name, Riverside Club Chat Room, on two lines. 3 is the shortened public key under it, 3a91f0c2...7be4d105. 4 is a signal icon and the time 9:11AM. 5 is the word Flood after the time. 6 is the row menu at the right end of the row."}
+![](/media/manage-contacts/contact-row-annotated.png){#fig:contact-row-parts width=60% alt="A close-up of one row on the Contacts screen, with 6 parts outlined and numbered. 1 is the group icon on the left. 2 is the name, Riverside Club Chat Room, on two lines. 3 is a signal icon and the time 9:11AM under it. 4 is the word Flood after the time. 5 is the shortened public key on the last line, 3a91f0c2...7be4d105. 6 is the row menu at the right end of the row."}
 
 | # | Part | Definition |
 |----|------------|------------------------|
 | 1 | Type icon | The contact's type, as in the table above. |
 | 2 | Name | The name the node's owner gave it. A long name wraps to a second line. |
-| 3 | Public key | A shortened form of the key that identifies the node. Two contacts can have the same name, but never the same key. |
-| 4 | Last heard | When your radio last heard the contact's advert. |
-| 5 | Route | How your radio sends messages to the contact. **Flood** means your radio doesn't know a path yet, so messages spread across the whole mesh. **Direct** means your radio reaches the contact without going through a repeater. When your radio knows a longer path, this shows how many hops it takes instead, such as **3 hops**. |
+| 3 | Last heard | When your radio last heard the contact's advert. For earlier days, it shows the date and time, such as **26/Dec 4:50PM**. |
+| 4 | Route | How your radio sends messages to the contact. **Flood** means your radio doesn't know a path yet, so messages spread across the whole mesh. **Direct** means your radio reaches the contact without going through a repeater. When your radio knows a longer path, this shows how many hops it takes instead, such as **3 hops**. |
+| 5 | Public key | A shortened form of the key that identifies the node. Two contacts can have the same name, but never the same key. |
 | 6 | Row menu | Opens the quick actions menu for the contact. |
+
+Unread messages from a contact show as a red number to the left of the row
+menu (⋮).
 
 ## How contacts get added {#contacts-added}
 

@@ -40,7 +40,7 @@ one from working.
 1. The app shows **Not Connected**. In the header, tap the connect
    button.
 
-![](/media/get-started/connect-not-connected.png){#fig:connect-not-connected alt="The Contacts screen with no radio connected. The header says Disconnected, and the screen says Not Connected and asks you to connect a MeshCore device."}
+![](/media/get-started/connect-not-connected.png){#fig:connect-not-connected alt="The Chats screen with no radio connected. The header says Disconnected and has a Connect button, and the screen says Not Connected and asks you to connect a MeshCore device."}
 :::
 
 ::: pair
@@ -64,7 +64,7 @@ one from working.
 ::: pair
 1. Wait for the app to finish connecting and open its setup.
 
-![](/media/get-started/connect-stuck-connecting.png){#fig:connect-stuck-connecting alt="The Contacts screen with the header showing Connecting and the message No Contacts."}
+![](/media/get-started/connect-stuck-connecting.png){#fig:connect-stuck-connecting alt="The Chats screen with the header showing Connecting and the message No Chats. The Chats tab is highlighted in the tab bar."}
 :::
 
 <!-- VERIFY: the name of the connect button in the header, and how to

@@ -11,13 +11,16 @@ description: >-
 
 ## The main screen {#main-screen}
 
+The tab bar at the bottom switches between 4 screens: Chats, Contacts,
+Channels, and Map. All 4 have the same layout: a header, a search bar, a
+content area, and the tab bar. The example here shows the Chats screen.
+
 ::: pair
 ### Header {#header}
 
 The row across the top (1) shows your radio's name and battery level, and holds
-controls that act on your radio and the app as a whole. The header appears
-on the Contacts, Channels, and Map screens. It doesn't appear on a contact's
-details screen or when you open a channel.
+controls that act on your radio and the app as a whole. It doesn't appear on
+a contact's details screen or when you open a channel.
 
 ### Search bar {#search-bar}
 
@@ -26,22 +29,45 @@ content area.
 
 ### Content area {#content-area}
 
-The middle of the screen (3) shows the items and information for whichever
-screen you've chosen in the tab bar: your contacts, your channels, or the
-map.
+The middle of the screen (3) shows the items and information for the tab
+you've chosen. The Chats screen also has a row of filter buttons at the top
+of this area.
 
 ### Tab bar {#tab-bar}
 
-The tab bar (4) at the bottom switches between the Contacts, Channels, and Map
-screens. A number on a tab shows how many unread messages are waiting there.
+The tab bar (4) highlights the screen you're on. The number on the Chats tab
+shows how many chats have unread messages.
 
-![](/media/learn-the-ui/main-screen-annotated.png){#fig:main-screen alt="A phone screenshot of the MeshCore app's main screen, held upright, with four regions outlined and numbered down the left side. 1 is the header, a dark bar across the top showing MeshCore, the battery level, and the radio name, with three icons at the right. 2 is the search bar just below it. 3 is the content area, which fills the middle of the screen and here lists two channels. 4 is the tab bar along the bottom, with Contacts, Channels, and Map tabs."}
+![](/media/learn-the-ui/main-screen-annotated.png){#fig:main-screen alt="A phone screenshot of the MeshCore app's main screen, held upright and showing the Chats screen, with 4 regions outlined and numbered down the left side. 1 is the header, a dark bar across the top showing MeshCore, the battery level, and the radio name, with 3 icons at the right. 2 is the search bar just below it, which reads Search 6 Chats. 3 is the content area, which fills the middle of the screen. It has a row of filter buttons at the top, a list of 6 chats, and a round new chat button at the lower right. 4 is the tab bar along the bottom, with Chats, Contacts, Channels, and Map tabs. The Chats tab is highlighted and has a red 4 on it."}
 :::
 
 ## Screen examples {#screen-examples}
 
 <!-- The images in this section have no captions, because each H3 heading
 already names the screen and works as its caption. -->
+
+### Chats screen {#chats-screen}
+
+::: pair
+The Chats screen brings your channels, direct messages, and chat rooms
+together in a single list. A chat appears here when it contains at least 1
+message, and the most recently updated chats are at the top.
+
+The filters below the search bar narrow the list to a kind of chat, such as
+chats with unread messages.
+
+Each row is a chat:
+
+- The icon on the left shows the type of chat.
+- The number on the right shows how many unread messages the chat contains.
+- Tap anywhere on the row to open the chat.
+
+To message someone who isn't listed, tap the new chat button (a bubble with a
+plus sign) at the lower right. To learn more about this screen, see [All
+chats at a glance](chat-all-chats.md).
+
+![](/media/chat-with-users/chats-screen.png){#fig:chats-screen-example alt="A phone screenshot of the Chats screen. Below the header, the search bar reads Search 4 Chats, with a row of filters under it. The list shows #test with a red 9, Public with a red 7, a contact named Alice with a star on her icon, and PrivateChannel. Each row shows the latest message and when it arrived. A round new chat button is at the lower right. In the tab bar at the bottom, the Chats tab is highlighted and has a red 2 on it, followed by the Contacts, Channels, and Map tabs."}
+:::
 
 ### Contacts screen {#contacts-screen}
 
@@ -60,7 +86,7 @@ Each row is one contact:
 - Tap the row menu (⋮) at the right end of the row to open a quick actions
   menu for that contact.
 
-![](/media/learn-the-ui/contacts-screen.png){#fig:contacts-screen alt="A phone screenshot of the Contacts screen. Below the header and a search bar reading Search 249 Contacts, a list of repeaters fills the screen. Each row has a tower icon on the left, then the repeater's name, a shortened public key, and when it was last heard, with a three-dot menu on the right. In the tab bar at the bottom, the Contacts tab is highlighted."}
+![](/media/learn-the-ui/contacts-screen.png){#fig:contacts-screen alt="A phone screenshot of the Contacts screen. Below the header and a search bar reading Search 249 Contacts, a list of repeaters fills the screen. Each row has a tower icon on the left, then the repeater's name, when it was last heard, and a shortened public key, with a three-dot menu on the right. In the tab bar at the bottom, the Contacts tab is highlighted."}
 :::
 
 ### Channels screen {#channels-screen}

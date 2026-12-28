@@ -258,6 +258,15 @@ left and the screenshot on the right. A `pair` holds one screenshot, and it
 works around paragraphs or inside numbered steps. Don't add `width` to an
 image inside a `pair`; the layout sets the size.
 
+In a procedure, a still screenshot goes beside one step: the step it shows.
+Put that step, and any paragraphs that belong to it, in the `pair`. Leave
+the other steps outside the `pair`, so they run the full width of the page.
+If a screenshot fits more than one step, choose the step whose action or
+result it shows best.
+
+A looping video can show several steps in motion, so all the steps it shows
+can go beside it.
+
 Like notes and tips, a `pair` is a fenced div:
 
 ```

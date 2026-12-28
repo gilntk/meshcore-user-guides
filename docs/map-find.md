@@ -40,9 +40,9 @@ Contacts screen.
 The filter chooses which contacts appear on the map and how the map shows
 them.
 
-::: pair
 1. On the Map screen, tap **Filter** (funnel).
 
+::: pair
 2. Choose the options you want. You can pick only 1 of the first 5 options at
    a time. The last 2 are check boxes, and you can turn each on or off.
 

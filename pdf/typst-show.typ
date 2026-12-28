@@ -11,7 +11,7 @@
 // The last published date. Shown on the cover and on the right side of
 // every footer.
 #let cover-date = [December 2026]
-#let cover-scope = [Covers the MeshCore app through version 1.51.1]
+#let cover-scope = [Covers the MeshCore app through version 1.52.0]
 #let cover-notice = [Not an official MeshCore project.]
 
 // ---- Colors and type ---------------------------------------------------

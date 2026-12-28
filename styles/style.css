@@ -89,3 +89,14 @@ table caption {
 .pdf-download-center {
   text-align: center;
 }
+
+/* Site header, copied from styles.css in the mesh-primer repo. */
+.navbar-brand .navbar-title {
+  font-family: "Space Grotesk", Inter, system-ui, sans-serif;
+  font-weight: 600;
+}
+.navbar-logo {
+  height: 32px;
+  max-height: 32px;
+  width: auto;
+}

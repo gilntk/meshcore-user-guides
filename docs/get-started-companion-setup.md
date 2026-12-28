@@ -85,7 +85,7 @@ confirm the preset's name. -->
 ::::
 
 ::: result
-The app shows the Contacts screen, and the header shows your name and
-your radio's battery level. Your contacts list is empty until someone's
-advert reaches you.
+The app shows the Chats screen, and the header shows your name and your
+radio's battery level. Your chats list is empty until you send or receive a
+message.
 :::
