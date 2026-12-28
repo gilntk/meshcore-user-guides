@@ -45,16 +45,13 @@ jobs:
 
       - name: Attach the PDF to the GitHub release
         # The PDF is downloaded from the GitHub release, not from Netlify
-        # (see _redirects). On a release, attach it to that release. On a
-        # manual run, replace the copy on the latest release.
+        # (see _redirects). A manual run skips this step and updates only the
+        # website, so you can check the site before you create the release.
+        if: github.event_name == 'release'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="${{ github.event.release.tag_name }}"
-          if [ -z "$TAG" ]; then
-            TAG=$(gh release view --json tagName --jq .tagName)
-          fi
-          gh release upload "$TAG" site/MeshCore-User-Guide.pdf --clobber
+          gh release upload "${{ github.event.release.tag_name }}" site/MeshCore-User-Guide.pdf --clobber
 
       - name: Keep the PDF out of the Netlify deploy
         # Without the file, Netlify follows the redirect in _redirects.
