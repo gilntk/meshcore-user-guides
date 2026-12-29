@@ -75,6 +75,13 @@ format:
     canonical-url: true
     include-in-header:
       text: |
+        <script>
+          // Without its final slash, /user-guide loads with no styles and
+          // broken links. Send the reader to the address with the slash.
+          if (location.pathname === '/user-guide') {
+            location.replace('/user-guide/' + location.search + location.hash);
+          }
+        </script>
         <link rel="apple-touch-icon" href="/../images/apple-touch-icon.png">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
